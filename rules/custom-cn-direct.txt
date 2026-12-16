@@ -1,1 +1,113 @@
 +.deepseek.com
+
+
+# ===== NetEase Mail =====
++.163.com
++.126.com
++.yeah.net
++.188.com
++.netease.com
+
+# ===== Tencent / WeChat / QQ =====
++.qq.com
++.qpic.cn
++.qlogo.cn
++.gtimg.com
++.wechat.com
++.weixin.qq.com
++.tenpay.com
++.tencent.com
++.tencent-cloud.com
+
+# ===== Alibaba / Taobao / Tmall / Alipay =====
++.taobao.com
++.tmall.com
++.alipay.com
++.alibaba.com
++.aliyun.com
++.alicdn.com
++.tbcdn.cn
++.mmstat.com
++.1688.com
++.aliexpress.com
+
+# ===== Baidu =====
++.baidu.com
++.bdstatic.com
++.bcebos.com
++.baidubce.com
++.hao123.com
+
+# ===== ByteDance / Douyin / Toutiao =====
++.douyin.com
++.iesdouyin.com
++.toutiao.com
++.toutiaoimg.com
++.byteimg.com
++.snssdk.com
++.bytedance.com
++.ixigua.com
++.feishu.cn
++.larkoffice.com
+
+# ===== JD =====
++.jd.com
++.360buy.com
++.360buyimg.com
++.jdcloud.com
+
+# ===== Meituan / Dianping =====
++.meituan.com
++.meituan.net
++.dianping.com
+
+# ===== Sina / Weibo =====
++.weibo.com
++.weibo.cn
++.sina.com.cn
++.sinaimg.cn
+
+# ===== Bilibili =====
++.bilibili.com
++.bilibili.tv
++.bilivideo.com
++.biliapi.net
+
+# ===== Xiaohongshu =====
++.xiaohongshu.com
++.xhscdn.com
+
+# ===== Zhihu =====
++.zhihu.com
++.zhimg.com
+
+# ===== Xiaomi =====
++.xiaomi.com
++.mi.com
++.miui.com
++.mijia.com
+
+# ===== Huawei =====
++.huawei.com
++.hihonor.com
++.honor.com
+
+# ===== Other Common Chinese Services =====
++.iqiyi.com
++.qiyi.com
++.youku.com
++.tudou.com
++.v.qq.com
++.mgtv.com
++.hunantv.com
++.1905.com
++.smzdm.com
++.什么值得买.com
++.ctrip.com
++.trip.com
++.qunar.com
++.fliggy.com
++.12306.cn
++.12306.com
++.gov.cn
++.cn
