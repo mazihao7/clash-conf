@@ -1,14 +1,54 @@
+
+# ==================================================
+# China Mainland Common Domains - Custom Direct
+# Local maintained domain list for Mihomo
+# ==================================================
+
+# ===== AI / LLM =====
 +.deepseek.com
++.kimi.com
++.moonshot.cn
++.moonshot.ai
++.doubao.com
++.volcengine.com
++.volces.com
++.bytepluses.com
++.yuanbao.tencent.com
++.hunyuan.tencent.com
++.qianwen.com
++.tongyi.com
++.aliyun.com
++.wenxin.baidu.com
++.yiyan.baidu.com
++.zhipuai.cn
++.bigmodel.cn
++.chatglm.cn
++.minimax.chat
++.minimaxi.com
++.modelscope.cn
++.siliconflow.cn
++.siliconflow.com
++.xfyun.cn
++.sparkdesk.cn
++.iflytek.com
++.baichuan-ai.com
++.01.ai
++.lingyiwanwu.com
++.stepfun.com
++.chatglm.cn
++.open.bigmodel.cn
 
-
-# ===== NetEase Mail =====
+# ===== NetEase / Mail =====
 +.163.com
 +.126.com
 +.yeah.net
 +.188.com
 +.netease.com
++.163yun.com
++.mail.163.com
++.mail.126.com
 
-# ===== Tencent / WeChat / QQ =====
+# ===== Tencent / QQ / WeChat =====
 +.qq.com
 +.qpic.cn
 +.qlogo.cn
@@ -18,6 +58,15 @@
 +.tenpay.com
 +.tencent.com
 +.tencent-cloud.com
++.qcloud.com
++.myqcloud.com
++.dnspod.cn
++.url.cn
++.weixinbridge.com
++.wechatpay.cn
++.foxmail.com
++.soso.com
++.sogou.com
 
 # ===== Alibaba / Taobao / Tmall / Alipay =====
 +.taobao.com
@@ -29,7 +78,19 @@
 +.tbcdn.cn
 +.mmstat.com
 +.1688.com
-+.aliexpress.com
++.alipayobjects.com
++.alibabausercontent.com
++.alibabacloud.com
++.aliyuncs.com
++.amap.com
++.gaode.com
++.autonavi.com
++.dingtalk.com
++.yuque.com
++.ele.me
++.eleme.cn
++.cainiao.com
++.菜鸟.com
 
 # ===== Baidu =====
 +.baidu.com
@@ -37,8 +98,15 @@
 +.bcebos.com
 +.baidubce.com
 +.hao123.com
++.baidupcs.com
++.baike.com
++.baijiahao.baidu.com
++.map.baidu.com
++.tieba.baidu.com
++.xueshu.baidu.com
++.pan.baidu.com
 
-# ===== ByteDance / Douyin / Toutiao =====
+# ===== ByteDance / Douyin / Toutiao / Feishu =====
 +.douyin.com
 +.iesdouyin.com
 +.toutiao.com
@@ -49,50 +117,91 @@
 +.ixigua.com
 +.feishu.cn
 +.larkoffice.com
++.volccdn.com
++.bytefcdn.com
++.zijieapi.com
++.douyinpic.com
++.douyinstatic.com
++.toutiaocdn.com
++.pstatp.com
++.ibytedtos.com
 
-# ===== JD =====
-+.jd.com
-+.360buy.com
-+.360buyimg.com
-+.jdcloud.com
+# ===== Zhihu =====
++.zhihu.com
++.zhimg.com
 
-# ===== Meituan / Dianping =====
-+.meituan.com
-+.meituan.net
-+.dianping.com
-
-# ===== Sina / Weibo =====
+# ===== Weibo / Sina =====
 +.weibo.com
 +.weibo.cn
 +.sina.com.cn
 +.sinaimg.cn
++.sina.cn
++.sinajs.cn
+
+# ===== Sohu =====
++.sohu.com
++.sohucs.com
++.itc.cn
++.sohu-inc.com
 
 # ===== Bilibili =====
 +.bilibili.com
 +.bilibili.tv
 +.bilivideo.com
 +.biliapi.net
++.biliapi.com
++.hdslb.com
 
 # ===== Xiaohongshu =====
 +.xiaohongshu.com
 +.xhscdn.com
++.xhslink.com
 
-# ===== Zhihu =====
-+.zhihu.com
-+.zhimg.com
+# ===== Kuaishou =====
++.kuaishou.com
++.gifshow.com
++.kwai.com
++.yximgs.com
 
-# ===== Xiaomi =====
-+.xiaomi.com
-+.mi.com
-+.miui.com
-+.mijia.com
+# ===== Douban =====
++.douban.com
++.doubanio.com
 
-# ===== Huawei =====
-+.huawei.com
-+.hihonor.com
-+.honor.com
+# ===== JD =====
++.jd.com
++.360buy.com
++.360buyimg.com
++.jdcloud.com
++.jcloudcs.com
++.jd.hk
 
-# ===== Other Common Chinese Services =====
+# ===== Pinduoduo / Vipshop / Suning =====
++.pinduoduo.com
++.yangkeduo.com
++.vip.com
++.suning.com
++.gome.com.cn
++.dangdang.com
++.mogujie.com
++.kaola.com
++.yanxuan.com
++.xiaomiyoupin.com
++.dewu.com
++.poizon.com
++.smzdm.com
++.zhuanzhuan.com
++.goofish.com
++.xianyu.com
+
+# ===== Meituan / Dianping =====
++.meituan.com
++.meituan.net
++.dianping.com
++.sankuai.com
++.maoyan.com
++.dianping.net
+
+# ===== Video / Streaming =====
 +.iqiyi.com
 +.qiyi.com
 +.youku.com
@@ -101,13 +210,391 @@
 +.mgtv.com
 +.hunantv.com
 +.1905.com
-+.smzdm.com
-+.什么值得买.com
++.pptv.com
++.letv.com
++.le.com
++.tv.sohu.com
++.douyu.com
++.huya.com
++.huoshan.com
++.acfun.cn
++.acfun.com
++.miguvideo.com
++.miguv.cn
++.cntv.cn
++.cctv.com
++.cctv.cn
+
+# ===== Music / Audio =====
++.music.163.com
++.music.126.net
++.kuwo.cn
++.kuwo.com
++.kugou.com
++.qqmusic.qq.com
++.y.qq.com
++.ximalaya.com
++.lizhi.fm
++.qingting.fm
++.5sing.com
++.kugou.net
+
+# ===== News / Media =====
++.people.com.cn
++.xinhuanet.com
++.chinanews.com.cn
++.cctv.com
++.cntv.cn
++.cnr.cn
++.gmw.cn
++.ifeng.com
++.thepaper.cn
++.yicai.com
++.jiemian.com
++.caixin.com
++.eastday.com
++.china.com
++.china.com.cn
++.chinadaily.com.cn
++.youth.cn
++.ce.cn
++.qstheory.cn
++.news.cn
++.news.cn
++.21jingji.com
++.36kr.com
++.huxiu.com
++.tmtpost.com
++.donews.com
++.jiemian.com
+
+# ===== Search / Browser =====
++.baidu.com
++.sogou.com
++.so.com
++.360.cn
++.2345.com
++.sm.cn
++.uc.cn
++.ucweb.com
++.quark.cn
++.toutiao.com
+
+# ===== Technology / Developer / Community =====
++.csdn.net
++.oschina.net
++.gitee.com
++.gitcode.com
++.jianshu.com
++.juejin.cn
++.segmentfault.com
++.cnblogs.com
++.51cto.com
++.iteye.com
++.v2ex.com
++.hostloc.com
++.52pojie.cn
++.吾爱破解.com
++.w3cschool.cn
++.runoob.com
++.aliyun.com
++.coding.net
++.tapd.cn
++.worktile.com
++.teambition.com
++.yuque.com
++.processon.com
++.modao.cc
++.lanhuapp.com
++.iconfont.cn
++.hellogithub.com
++. juejin.cn
+
+# ===== Xiaomi / Huawei / Honor / OPPO / vivo =====
++.xiaomi.com
++.mi.com
++.miui.com
++.mijia.com
++.mi-img.com
++.xiaomiev.com
++.huawei.com
++.hihonor.com
++.honor.com
++.vmall.com
++.hicloud.com
++.heytap.com
++.oppo.com
++.oppo.cn
++.vivo.com
++.vivo.com.cn
++.iqoo.com
++.oneplus.com
++.realme.com
++.meizu.com
++.flyme.cn
++.lenovo.com.cn
++.motorola.com.cn
++.zte.com.cn
++.nubia.com
++.transsion.com
+
+# ===== Apple China =====
++.apple.com.cn
++.icloud.com.cn
+
+# ===== Cloud / CDN / Storage =====
++.aliyuncs.com
++.aliyun.com
++.qcloud.com
++.myqcloud.com
++.huaweicloud.com
++.huaweicloudapis.com
++.volcengine.com
++.volces.com
++.jdcloud.com
++.ucloud.cn
++.upyun.com
++.qiniu.com
++.qiniucdn.com
++.ksyun.com
++.kingsoft.com
++.wosms.cn
++.又拍云.com
++.cloud.tencent.com
++.cloud.baidu.com
+
+# ===== Travel / Transport / Railway =====
 +.ctrip.com
-+.trip.com
 +.qunar.com
 +.fliggy.com
++.tuniu.com
++.ly.com
++.elong.com
 +.12306.cn
 +.12306.com
++.didi.cn
++.didichuxing.com
++.hellobike.com
++.mobike.com
++.caocao.com
++.trip.com.cn
++.mafengwo.cn
++.8684.cn
++.airchina.com.cn
++.ceair.com
++.csair.com
++.hnair.com
++.shenzhenair.com
++.springairlines.com
++.ch.com
++.bcia.com.cn
++.airport-sh.com
++.railway.cn
+
+# ===== Food / Delivery / Lifestyle =====
++.ele.me
++.eleme.cn
++.meituan.com
++.dianping.com
++.koubei.com
++.hema.com
++.freshhema.com
++.maoyan.com
++.damai.cn
++.showstart.com
++.58.com
++.ganji.com
++.anjuke.com
++.lianjia.com
++.ke.com
++.fang.com
++.beike.com
++.zufang.com
+
+# ===== Office / Enterprise =====
++.feishu.cn
++.larkoffice.com
++.dingtalk.com
++.wecom.work
++.work.weixin.qq.com
++.wps.cn
++.wps.com
++.kingsoft.com
++.yonyou.com
++.chanjet.com
++.seeyon.com
++.landray.com
++.weaver.com.cn
++.fanruan.com
++.finebi.com
++.jiandaoyun.com
+
+# ===== Finance / Securities =====
++.eastmoney.com
++.10jqka.com.cn
++.xueqiu.com
++.jrj.com.cn
++.hexun.com
++.cs.com.cn
++.cnstock.com
++.sse.com.cn
++.szse.cn
++.wind.com.cn
++.stcn.com
++.cninfo.com.cn
++.ifind.com.cn
++.choice.com.cn
+
+# ===== Banks / Payment =====
++.icbc.com.cn
++.abchina.com
++.boc.cn
++.bankcomm.com
++.ccb.com
++.cmbchina.com
++.psbc.com
++.citicbank.com
++.pingan.com
++.cmbc.com.cn
++.spdb.com.cn
++.cgbchina.com.cn
++.hxb.com.cn
++.cebbank.com
++.bankofshanghai.com
++.bjrcb.com
++.webank.com
++.mybank.cn
++.unionpay.com
++.95516.com
++.95559.com.cn
++.95588.com
++.95533.com
++.95566.com
++.95599.com
+
+# ===== Telecom Operators =====
++.10086.cn
++.chinamobile.com
++.10010.com
++.chinaunicom.com
++.10000.com.cn
++.189.cn
++.chinatelecom.cn
++.189cloud.cn
++.139.com
++.189.cn
++.189.cn
++.10086.com
+
+# ===== Government / Education =====
 +.gov.cn
-+.cn
++.edu.cn
++.12345.cn
++.moe.gov.cn
++.chinatax.gov.cn
++.chinacourt.org
++.court.gov.cn
++.people.com.cn
++.nic.cn
++.cnnic.cn
++.cas.cn
++.ac.cn
++.cma.gov.cn
++.nhc.gov.cn
++.fmprc.gov.cn
++.mps.gov.cn
++.samr.gov.cn
++.miit.gov.cn
++.most.gov.cn
++.mof.gov.cn
++.mofcom.gov.cn
++.stats.gov.cn
+
+# ===== Recruitment / Jobs =====
++.zhipin.com
++.51job.com
++.zhaopin.com
++.liepin.com
++.bosszhipin.com
++.lagou.com
++.yingjiesheng.com
++.nowcoder.com
+
+# ===== Auto / Automotive =====
++.autohome.com.cn
++.pcauto.com.cn
++.che168.com
++.dongchedi.com
++.yiche.com
++.bitauto.com
++.易车.com
++.汽车之家.com
++.xcar.com.cn
++.12365auto.com
++.guazi.com
++.renrenche.com
+
+# ===== Real Estate =====
++.fang.com
++.anjuke.com
++.lianjia.com
++.ke.com
++.beike.com
++.m.fang.com
++.58.com
++.ganji.com
+
+# ===== Weather / Maps / Utilities =====
++.weather.com.cn
++.tianqi.com
++.2345.com
++.amap.com
++.gaode.com
++.autonavi.com
++.map.baidu.com
++.kuaidi100.com
++.快递100.com
++.ip138.com
++.tool.lu
++.aliyun.com
+
+# ===== Games / Game Platforms =====
++.4399.com
++.7k7k.com
++.17173.com
++.duowan.com
++.wanmei.com
++.37.com
++.9game.cn
++.taptap.cn
++.taptap.com
++.4399sy.com
++.netease.com
++.qq.com
++.battlenet.com.cn
++.wegame.com.cn
++.steamchina.com
+
+# ===== Other Common Domestic Services =====
++.qcc.com
++.tianyancha.com
++.qixin.com
++.aizhan.com
++.chinaz.com
++.admin5.com
++.站长之家.com
++.zol.com.cn
++.pconline.com.cn
++.pchome.net
++.zol.com.cn
++.tvmao.com
++.120ask.com
++.39.net
++.120.net
++.dxy.cn
++.dxy.com
++.haodf.com
++.chunyuyisheng.com
++.guahao.com
++.jiankang.com
++.cn-healthcare.com
