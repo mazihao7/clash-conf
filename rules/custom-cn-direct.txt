@@ -133,6 +133,7 @@
 # ===== Weibo / Sina =====
 +.weibo.com
 +.weibo.cn
++.weibocdn.com
 +.sina.com.cn
 +.sinaimg.cn
 +.sina.cn
@@ -598,3 +599,33 @@
 +.guahao.com
 +.jiankang.com
 +.cn-healthcare.com
+
+# ===== Domestic CDN / Static Resources =====
++.alicdn.com
++.tbcdn.cn
++.360buyimg.com
++.jdcloud.com
++.qpic.cn
++.qlogo.cn
++.gtimg.com
++.bdstatic.com
++.bcebos.com
++.zhimg.com
++.xhscdn.com
++.hdslb.com
++.bilivideo.com
++.toutiaoimg.com
++.byteimg.com
++.pstatp.com
++.douyinpic.com
++.douyinstatic.com
++.weibocdn.com
++.sinaimg.cn
++.sinajs.cn
++.meituan.net
++.sankuai.com
++.qiniucdn.com
++.qiniu.com
++.upyun.com
++.ksyuncs.com
++.ks-cdn.com
