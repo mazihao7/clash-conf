@@ -47,6 +47,7 @@
 +.163yun.com
 +.mail.163.com
 +.mail.126.com
++.youdao.com
 
 # ===== Tencent / QQ / WeChat =====
 +.qq.com
